@@ -108,7 +108,6 @@ Personal portfolio site presenting DFIR projects, skills and training — deploy
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ehram28&show_icons=true&bg_color=0d1117&title_color=39d353&icon_color=d4af37&text_color=e6edf3&border_color=1f4d2e&hide_border=false" alt="GitHub stats" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ehram28&background=0d1117&ring=39d353&fire=d4af37&currStreakLabel=39d353&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&border=1f4d2e" alt="GitHub streak" />
 
 </div>
