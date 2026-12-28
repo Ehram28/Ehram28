@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-0a0b56389)
 [![Linktree](https://img.shields.io/badge/Linktree-Links-39d353?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/rizwanahmedpk1)
 [![CV](https://img.shields.io/badge/CV-View%20PDF-d4af37?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/cv)
-[![Email](https://img.shields.io/badge/Email-nawzirahmed4%40gmail.com-e6edf3?style=for-the-badge&logo=gmail&logoColor=black)](mailto:nawzirahmed4@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ehram0506%40gmail.com-e6edf3?style=for-the-badge&logo=gmail&logoColor=black)](mailto:ehram0506@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Ehram28&label=CASE%20FILE%20VIEWS&color=39d353&style=flat-square)
 ![Focus](https://img.shields.io/badge/FOCUS-DFIR-0f1a12?style=flat-square&logo=shield&logoColor=39d353)
@@ -50,9 +50,9 @@ memory-forensics/  incident-response/  log-correlation/  secure-engineering/
 <td width="50%" valign="top">
 
 ### 🧾 Exhibit A — Digital Evidence Management System
-Windows desktop app for managing digital evidence — secure login, case selection, add/view evidence records with database-backed storage.
+Role-based ASP.NET Core MVC web app for forensic case management — SHA-256 evidence integrity, chain-of-custody history and full audit trail.
 
-`C#` `.NET` `WinForms` `DFIR`
+`C#` `ASP.NET Core MVC` `.NET 8` `SQL Server` `DFIR`
 
 [**→ Open case file**](https://github.com/Ehram28/Digital-Evidence-Management-System)
 
@@ -144,7 +144,7 @@ Internships, freelance work ya collaboration ke liye:
 
 [![Portfolio](https://img.shields.io/badge/portfolio--rho--blue--12.vercel.app-0ea5b7?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/rizwan--ahmed--0a0b56389-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-0a0b56389)
-[![Email](https://img.shields.io/badge/nawzirahmed4%40gmail.com-e6edf3?style=flat-square&logo=gmail&logoColor=black)](mailto:nawzirahmed4@gmail.com)
+[![Email](https://img.shields.io/badge/ehram0506%40gmail.com-e6edf3?style=flat-square&logo=gmail&logoColor=black)](mailto:ehram0506@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,50:39d353,100:0f1a12&height=60&section=footer&text=&fontSize=1" width="100%"/>
 
