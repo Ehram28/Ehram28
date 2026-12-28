@@ -1,27 +1,158 @@
-# 💫 About Me:
-🔭 **Currently Exploring:** The world of Cybersecurity, Digital Forensics, and next-generation authentication systems. Building innovative security projects and exploring NeuroAuth.<br><br>👯 **Open to Collaborate:** Cybersecurity Research, Digital Forensics, Memory Forensics, Threat Intelligence, Ethical Hacking, and Open-Source Security Projects.<br><br>🤝 **Seeking Knowledge & Mentorship:** Advanced Forensic Investigations, Malware Analysis, Incident Response, Reverse Engineering, and Post-Quantum Cryptography (PQC).<br><br>🌱 **Currently Learning:** Digital Forensics | Memory Forensics | Linux | Malware Analysis | Incident Response | Security Research.<br><br>💬 **Let's Talk About:** Digital Evidence, Cybersecurity, Forensic Investigations, Chain of Custody, Authentication Systems, Linux, C++, and Emerging Security Technologies.<br><br>⚡ **Beyond the Code:** Fascinated by the intersection of Neuroscience × Cybersecurity × Quantum Computing. Exploring how brain-inspired technologies and quantum-resistant security could shape the future of digital identity.
+<div align="center">
 
+<img src="./banner.svg" alt="Rizwan Ahmed — DFIR" width="100%"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/rizwan.ahmed.491863/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its.mr.ehram/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rizwan-ahmed-a42b9a295?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/RizwanA39787842) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ehram0506@gmail.com) 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+digital+forensics+practitioner;%24+grep+-r+%22evidence%22+./case-files;%24+volatility+-f+memory.raw+windows.pslist;evidence+%3E+assumptions_" alt="Typing SVG" /></a>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ehram28&theme=react&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Ehram28&theme=react&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ehram28&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5b7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-0a0b56389)
+[![Linktree](https://img.shields.io/badge/Linktree-Links-39d353?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/rizwanahmedpk1)
+[![CV](https://img.shields.io/badge/CV-View%20PDF-d4af37?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/cv)
+[![Email](https://img.shields.io/badge/Email-nawzirahmed4%40gmail.com-e6edf3?style=for-the-badge&logo=gmail&logoColor=black)](mailto:nawzirahmed4@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Ehram28&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+![Profile Views](https://komarev.com/ghpvc/?username=Ehram28&label=CASE%20FILE%20VIEWS&color=39d353&style=flat-square)
+![Focus](https://img.shields.io/badge/FOCUS-DFIR-0f1a12?style=flat-square&logo=shield&logoColor=39d353)
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-d4af37?style=flat-square&logoColor=white)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Ehram28&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1a12,50:39d353,100:d4af37&height=60&section=header&text=&fontSize=1" width="100%"/>
+
+## 🗂️ `CASE-001` — About Me
+
+```console
+┌─[rizwan@dfir-lab]─[~/case-files]
+└──╼ $ cat about.txt
+
+  Name        : Rizwan Ahmed
+  Degree      : BS Software Engineering, MUST (2024–2028)
+  Base        : Mirpur, AJK, Pakistan
+  Role        : Digital Forensics Practitioner in Training
+  Speciality  : Endpoint artifacts · logs · timelines · secure dashboards
+  Method      : RBAC, validation & audit-friendly design
+
+┌─[rizwan@dfir-lab]─[~/case-files]
+└──╼ $ ls focus/
+memory-forensics/  incident-response/  log-correlation/  secure-engineering/
+```
+
+- 🎓 **BS Software Engineering** — Mirpur University of Science and Technology (MUST), 2024–2028
+- 🛡️ **DFIR focus** — endpoint evidence triage, investigation dashboards, security-aware engineering
+- 🔬 Har finding ke peeche saboot: explainable, evidence-linked investigation
+- ✨ Side quest: building **ANILLIEA** — *Elegance in Every Detail*
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ehram28&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🔍 `CASE-002` — Forensic Case Studies
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 Exhibit A — Digital Evidence Management System
+Windows desktop app for managing digital evidence — secure login, case selection, add/view evidence records with database-backed storage.
+
+`C#` `.NET` `WinForms` `DFIR`
+
+[**→ Open case file**](https://github.com/Ehram28/Digital-Evidence-Management-System)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Exhibit B — Portfolio
+Personal portfolio site presenting DFIR projects, skills and training — deployed live on Vercel.
+
+`TypeScript` `Next.js` `React` `CSS`
+
+[**→ Open case file**](https://github.com/Ehram28/Portfolio) · [**Live site**](https://portfolio-ehram.vercel.app)
+
+</td>
+</tr>
+</table>
+
+### 🧪 Currently Under Investigation
+
+> [**Memory Forensics Deep Dive**](https://github.com/Ehram28/Memory-Forensics-Deep-Dive) — Python toolkit around Volatility for memory-dump analysis: process, network and string extraction with hash utilities. `Python` `Volatility` `Memory Forensics` — *in progress, evidence being collected.*
+
+---
+
+## 🧰 `CASE-003` — Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cs,ts,js,react,nextjs,linux,git,github,vscode&theme=dark" alt="Tech stack" />
+
+</div>
+
+**DFIR & Security**
+
+![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-0f1a12?style=for-the-badge&logo=shield&logoColor=39d353)
+![Incident Response](https://img.shields.io/badge/Incident_Response-0f1a12?style=for-the-badge&logo=shield&logoColor=39d353)
+![Log Analysis](https://img.shields.io/badge/Log_Analysis-0f1a12?style=for-the-badge&logo=shield&logoColor=39d353)
+![Memory Forensics](https://img.shields.io/badge/Memory_Forensics-0f1a12?style=for-the-badge&logo=shield&logoColor=39d353)
+![Linux](https://img.shields.io/badge/Linux-0f1a12?style=for-the-badge&logo=linux&logoColor=39d353)
+
+**Languages & Web**
+
+![Python](https://img.shields.io/badge/Python-1a1608?style=for-the-badge&logo=python&logoColor=f3d27a)
+![C#](https://img.shields.io/badge/C%23-1a1608?style=for-the-badge&logo=csharp&logoColor=f3d27a)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1608?style=for-the-badge&logo=typescript&logoColor=f3d27a)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1608?style=for-the-badge&logo=javascript&logoColor=f3d27a)
+![React](https://img.shields.io/badge/React-1a1608?style=for-the-badge&logo=react&logoColor=f3d27a)
+![Next.js](https://img.shields.io/badge/Next.js-1a1608?style=for-the-badge&logo=nextdotjs&logoColor=f3d27a)
+![SQL](https://img.shields.io/badge/SQL-1a1608?style=for-the-badge&logo=postgresql&logoColor=f3d27a)
+
+---
+
+## 📊 `CASE-004` — Activity Log
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ehram28&show_icons=true&bg_color=0d1117&title_color=39d353&icon_color=d4af37&text_color=e6edf3&border_color=1f4d2e&hide_border=false" alt="GitHub stats" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ehram28&background=0d1117&ring=39d353&fire=d4af37&currStreakLabel=39d353&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&border=1f4d2e" alt="GitHub streak" />
+
+</div>
+
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ehram28/Ehram28/output/github-snake-dark.svg" alt="Contribution snake eating empty days" width="100%"/>
+
+*🐍 The snake eats the empty days — commit daily to keep it fed.*
+
+</div>
+
+---
+
+## 📋 `CASE-005` — Training & Practice
+
+<details>
+<summary><b>Open training record</b> 🔎</summary>
+<br/>
+
+- **Digital Forensics Fundamentals** — 2026
+- **Linux Security and Evidence Triage** — 2026
+- **Secure Web Application Development** — 2025–2026
+- **Current focus** — Linux labs, log correlation, case documentation
+
+</details>
+
+---
+
+## 📡 `CASE-006` — Open Channel
+
+Internships, freelance work ya collaboration ke liye:
+
+[![Portfolio](https://img.shields.io/badge/portfolio--rho--blue--12.vercel.app-0ea5b7?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/rizwan--ahmed--0a0b56389-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-0a0b56389)
+[![Email](https://img.shields.io/badge/nawzirahmed4%40gmail.com-e6edf3?style=flat-square&logo=gmail&logoColor=black)](mailto:nawzirahmed4@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,50:39d353,100:0f1a12&height=60&section=footer&text=&fontSize=1" width="100%"/>
+
+<div align="center">
+
+`00000000  52 69 7A 77 61 6E 20 41 68 6D 65 64 20 7C 20 44 46 49 52  |Rizwan Ahmed | DFIR|`
+
+*Chain of custody maintained. 🐠 The fish eats only empty days — commit daily.*
+
+</div>
