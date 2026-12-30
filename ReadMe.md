@@ -64,7 +64,29 @@ Personal portfolio site presenting DFIR projects, skills and training — deploy
 
 `TypeScript` `Next.js` `React` `CSS`
 
-[**→ Open case file**](https://github.com/Ehram28/Portfolio) · [**Live site**](https://portfolio-ehram.vercel.app)
+[**→ Open case file**](https://github.com/Ehram28/Portfolio) · [**Live site**](https://portfolio-rho-blue-12.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Exhibit C — Endpoint Artifact Intelligence Dashboard
+DFIR investigation tool that parses 12 Windows forensic artifacts into one timeline, with explainable MITRE ATT&CK-mapped flags, IOC matching, case management, role-based login and PDF reporting. *Status: in progress — live demo up, real-evidence validation next.*
+
+`Python` `FastAPI` `Next.js` `TypeScript` `SQLite` `DFIR`
+
+[**→ Open case file**](https://github.com/Ehram28/Endpoint-Artifact-Intelligence-Dashboard) · [**Live demo**](https://endpoint-artifact-intelligence-dash.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚧 Status
+Portfolio and featured projects are **in progress** — actively built, tested and refined. Evidence over assumptions, always.
+
+`In Progress` `Building in Public`
+
+[**→ Portfolio live site**](https://portfolio-rho-blue-12.vercel.app/)
 
 </td>
 </tr>
