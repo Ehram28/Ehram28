@@ -4,10 +4,10 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+digital+forensics+practitioner;%24+grep+-r+%22evidence%22+./case-files;%24+volatility+-f+memory.raw+windows.pslist;evidence+%3E+assumptions_" alt="Typing SVG" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5b7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5b7?style=for-the-badge&logo=vercel&logoColor=white)](https://ehram-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-0a0b56389)
 [![Linktree](https://img.shields.io/badge/Linktree-Links-39d353?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/rizwanahmedpk1)
-[![CV](https://img.shields.io/badge/CV-View%20PDF-d4af37?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/cv)
+[![CV](https://img.shields.io/badge/CV-View%20PDF-d4af37?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ehram-portfolio.vercel.app/cv)
 [![Email](https://img.shields.io/badge/Email-ehram0506%40gmail.com-e6edf3?style=for-the-badge&logo=gmail&logoColor=black)](mailto:ehram0506@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Ehram28&label=CASE%20FILE%20VIEWS&color=39d353&style=flat-square)
@@ -64,7 +64,7 @@ Personal portfolio site presenting DFIR projects, skills and training — deploy
 
 `TypeScript` `Next.js` `React` `CSS`
 
-[**→ Open case file**](https://github.com/Ehram28/Portfolio) · [**Live site**](https://portfolio-rho-blue-12.vercel.app/)
+[**→ Open case file**](https://github.com/Ehram28/Portfolio) · [**Live site**](https://ehram-portfolio.vercel.app/)
 
 </td>
 </tr>
@@ -86,7 +86,7 @@ Portfolio and featured projects are **in progress** — actively built, tested a
 
 `In Progress` `Building in Public`
 
-[**→ Portfolio live site**](https://portfolio-rho-blue-12.vercel.app/)
+[**→ Portfolio live site**](https://ehram-portfolio.vercel.app/)
 
 </td>
 </tr>
@@ -164,7 +164,7 @@ Portfolio and featured projects are **in progress** — actively built, tested a
 
 Internships, freelance work ya collaboration ke liye:
 
-[![Portfolio](https://img.shields.io/badge/portfolio--rho--blue--12.vercel.app-0ea5b7?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-rho-blue-12.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/ehram--portfolio.vercel.app-0ea5b7?style=flat-square&logo=vercel&logoColor=white)](https://ehram-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/rizwan--ahmed--0a0b56389-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-0a0b56389)
 [![Email](https://img.shields.io/badge/ehram0506%40gmail.com-e6edf3?style=flat-square&logo=gmail&logoColor=black)](mailto:ehram0506@gmail.com)
 
